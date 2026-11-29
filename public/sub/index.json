@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-29T03:45:28.952Z",
+  "generated": "2026-11-29T11:47:54.599Z",
   "countries": [
     {
       "cc": "TR",
@@ -22,7 +22,7 @@
       "name": "آلمان",
       "flag": "🇩🇪",
       "count": 6,
-      "verified": 1,
+      "verified": 2,
       "file": "de.txt"
     },
     {
@@ -38,7 +38,7 @@
       "name": "فنلاند",
       "flag": "🇫🇮",
       "count": 6,
-      "verified": 1,
+      "verified": 2,
       "file": "fi.txt"
     },
     {
@@ -54,7 +54,7 @@
       "name": "بریتانیا",
       "flag": "🇬🇧",
       "count": 6,
-      "verified": 3,
+      "verified": 0,
       "file": "gb.txt"
     },
     {
@@ -62,7 +62,7 @@
       "name": "فرانسه",
       "flag": "🇫🇷",
       "count": 6,
-      "verified": 1,
+      "verified": 2,
       "file": "fr.txt"
     },
     {
@@ -70,7 +70,7 @@
       "name": "سوئیس",
       "flag": "🇨🇭",
       "count": 6,
-      "verified": 4,
+      "verified": 6,
       "file": "ch.txt"
     },
     {
@@ -78,7 +78,7 @@
       "name": "اتریش",
       "flag": "🇦🇹",
       "count": 4,
-      "verified": 3,
+      "verified": 2,
       "file": "at.txt"
     },
     {
@@ -86,7 +86,7 @@
       "name": "چک",
       "flag": "🇨🇿",
       "count": 6,
-      "verified": 0,
+      "verified": 3,
       "file": "cz.txt"
     },
     {
@@ -94,15 +94,23 @@
       "name": "لهستان",
       "flag": "🇵🇱",
       "count": 6,
-      "verified": 1,
+      "verified": 0,
       "file": "pl.txt"
+    },
+    {
+      "cc": "UA",
+      "name": "اوکراین",
+      "flag": "🇺🇦",
+      "count": 1,
+      "verified": 0,
+      "file": "ua.txt"
     },
     {
       "cc": "IT",
       "name": "ایتالیا",
       "flag": "🇮🇹",
       "count": 6,
-      "verified": 3,
+      "verified": 4,
       "file": "it.txt"
     },
     {
@@ -117,15 +125,23 @@
       "cc": "RO",
       "name": "رومانی",
       "flag": "🇷🇴",
-      "count": 3,
-      "verified": 0,
+      "count": 6,
+      "verified": 1,
       "file": "ro.txt"
+    },
+    {
+      "cc": "BG",
+      "name": "بلغارستان",
+      "flag": "🇧🇬",
+      "count": 4,
+      "verified": 1,
+      "file": "bg.txt"
     },
     {
       "cc": "MD",
       "name": "مولداوی",
       "flag": "🇲🇩",
-      "count": 2,
+      "count": 4,
       "verified": 0,
       "file": "md.txt"
     },
@@ -141,7 +157,7 @@
       "cc": "DK",
       "name": "دانمارک",
       "flag": "🇩🇰",
-      "count": 3,
+      "count": 6,
       "verified": 0,
       "file": "dk.txt"
     },
@@ -149,7 +165,7 @@
       "cc": "NO",
       "name": "نروژ",
       "flag": "🇳🇴",
-      "count": 1,
+      "count": 2,
       "verified": 1,
       "file": "no.txt"
     },
@@ -157,15 +173,23 @@
       "cc": "IE",
       "name": "ایرلند",
       "flag": "🇮🇪",
-      "count": 3,
+      "count": 5,
       "verified": 0,
       "file": "ie.txt"
+    },
+    {
+      "cc": "EE",
+      "name": "استونی",
+      "flag": "🇪🇪",
+      "count": 6,
+      "verified": 1,
+      "file": "ee.txt"
     },
     {
       "cc": "LV",
       "name": "لتونی",
       "flag": "🇱🇻",
-      "count": 2,
+      "count": 6,
       "verified": 0,
       "file": "lv.txt"
     },
@@ -173,7 +197,7 @@
       "cc": "LT",
       "name": "لیتوانی",
       "flag": "🇱🇹",
-      "count": 2,
+      "count": 6,
       "verified": 0,
       "file": "lt.txt"
     },
@@ -182,7 +206,7 @@
       "name": "آمریکا",
       "flag": "🇺🇸",
       "count": 6,
-      "verified": 0,
+      "verified": 2,
       "file": "us.txt"
     },
     {
@@ -198,7 +222,7 @@
       "name": "ژاپن",
       "flag": "🇯🇵",
       "count": 6,
-      "verified": 4,
+      "verified": 3,
       "file": "jp.txt"
     },
     {
@@ -206,7 +230,7 @@
       "name": "سنگاپور",
       "flag": "🇸🇬",
       "count": 6,
-      "verified": 1,
+      "verified": 2,
       "file": "sg.txt"
     },
     {
@@ -214,7 +238,7 @@
       "name": "هنگ‌کنگ",
       "flag": "🇭🇰",
       "count": 6,
-      "verified": 4,
+      "verified": 3,
       "file": "hk.txt"
     },
     {
@@ -222,14 +246,14 @@
       "name": "کره جنوبی",
       "flag": "🇰🇷",
       "count": 6,
-      "verified": 3,
+      "verified": 2,
       "file": "kr.txt"
     },
     {
       "cc": "AU",
       "name": "استرالیا",
       "flag": "🇦🇺",
-      "count": 6,
+      "count": 3,
       "verified": 0,
       "file": "au.txt"
     },
@@ -245,7 +269,7 @@
       "cc": "IN",
       "name": "هند",
       "flag": "🇮🇳",
-      "count": 5,
+      "count": 6,
       "verified": 1,
       "file": "in.txt"
     },
@@ -253,8 +277,8 @@
       "cc": "ZA",
       "name": "آفریقای جنوبی",
       "flag": "🇿🇦",
-      "count": 4,
-      "verified": 3,
+      "count": 2,
+      "verified": 2,
       "file": "za.txt"
     },
     {
@@ -274,36 +298,44 @@
       "file": "kw.txt"
     },
     {
-      "cc": "BY",
-      "name": "بلاروس",
-      "flag": "🇧🇾",
-      "count": 5,
-      "verified": 1,
-      "file": "by.txt"
+      "cc": "AL",
+      "name": "آلبانی",
+      "flag": "🇦🇱",
+      "count": 2,
+      "verified": 0,
+      "file": "al.txt"
     },
     {
       "cc": "RU",
       "name": "RU",
       "flag": "🇷🇺",
       "count": 6,
-      "verified": 0,
+      "verified": 2,
       "file": "ru.txt"
-    },
-    {
-      "cc": "NG",
-      "name": "نیجریه",
-      "flag": "🇳🇬",
-      "count": 1,
-      "verified": 0,
-      "file": "ng.txt"
     },
     {
       "cc": "KZ",
       "name": "قزاقستان",
       "flag": "🇰🇿",
-      "count": 3,
-      "verified": 2,
+      "count": 6,
+      "verified": 3,
       "file": "kz.txt"
+    },
+    {
+      "cc": "TW",
+      "name": "تایوان",
+      "flag": "🇹🇼",
+      "count": 2,
+      "verified": 0,
+      "file": "tw.txt"
+    },
+    {
+      "cc": "BY",
+      "name": "بلاروس",
+      "flag": "🇧🇾",
+      "count": 6,
+      "verified": 2,
+      "file": "by.txt"
     },
     {
       "cc": "VN",
@@ -314,44 +346,100 @@
       "file": "vn.txt"
     },
     {
-      "cc": "AL",
-      "name": "آلبانی",
-      "flag": "🇦🇱",
+      "cc": "RS",
+      "name": "صربستان",
+      "flag": "🇷🇸",
       "count": 1,
       "verified": 0,
-      "file": "al.txt"
+      "file": "rs.txt"
     },
     {
-      "cc": "LU",
-      "name": "لوکزامبورگ",
-      "flag": "🇱🇺",
-      "count": 1,
-      "verified": 0,
-      "file": "lu.txt"
-    },
-    {
-      "cc": "BZ",
-      "name": "بلیز",
-      "flag": "🇧🇿",
+      "cc": "SC",
+      "name": "سیشل",
+      "flag": "🇸🇨",
       "count": 6,
       "verified": 0,
-      "file": "bz.txt"
+      "file": "sc.txt"
+    },
+    {
+      "cc": "NE",
+      "name": "NE",
+      "flag": "🇳🇪",
+      "count": 1,
+      "verified": 0,
+      "file": "ne.txt"
+    },
+    {
+      "cc": "NG",
+      "name": "نیجریه",
+      "flag": "🇳🇬",
+      "count": 2,
+      "verified": 0,
+      "file": "ng.txt"
+    },
+    {
+      "cc": "IL",
+      "name": "اسرائیل",
+      "flag": "🇮🇱",
+      "count": 1,
+      "verified": 0,
+      "file": "il.txt"
+    },
+    {
+      "cc": "NZ",
+      "name": "NZ",
+      "flag": "🇳🇿",
+      "count": 1,
+      "verified": 0,
+      "file": "nz.txt"
+    },
+    {
+      "cc": "GR",
+      "name": "یونان",
+      "flag": "🇬🇷",
+      "count": 2,
+      "verified": 0,
+      "file": "gr.txt"
+    },
+    {
+      "cc": "SI",
+      "name": "اسلوونی",
+      "flag": "🇸🇮",
+      "count": 1,
+      "verified": 0,
+      "file": "si.txt"
+    },
+    {
+      "cc": "MY",
+      "name": "مالزی",
+      "flag": "🇲🇾",
+      "count": 2,
+      "verified": 1,
+      "file": "my.txt"
+    },
+    {
+      "cc": "SK",
+      "name": "اسلواکی",
+      "flag": "🇸🇰",
+      "count": 1,
+      "verified": 0,
+      "file": "sk.txt"
+    },
+    {
+      "cc": "ID",
+      "name": "اندونزی",
+      "flag": "🇮🇩",
+      "count": 1,
+      "verified": 0,
+      "file": "id.txt"
     },
     {
       "cc": "CY",
       "name": "قبرس",
       "flag": "🇨🇾",
-      "count": 6,
-      "verified": 0,
+      "count": 2,
+      "verified": 1,
       "file": "cy.txt"
-    },
-    {
-      "cc": "PH",
-      "name": "فیلیپین",
-      "flag": "🇵🇭",
-      "count": 1,
-      "verified": 0,
-      "file": "ph.txt"
     },
     {
       "cc": "UZ",
@@ -362,60 +450,44 @@
       "file": "uz.txt"
     },
     {
+      "cc": "LI",
+      "name": "LI",
+      "flag": "🇱🇮",
+      "count": 1,
+      "verified": 1,
+      "file": "li.txt"
+    },
+    {
+      "cc": "CW",
+      "name": "CW",
+      "flag": "🇨🇼",
+      "count": 1,
+      "verified": 0,
+      "file": "cw.txt"
+    },
+    {
+      "cc": "BZ",
+      "name": "بلیز",
+      "flag": "🇧🇿",
+      "count": 2,
+      "verified": 0,
+      "file": "bz.txt"
+    },
+    {
+      "cc": "PH",
+      "name": "فیلیپین",
+      "flag": "🇵🇭",
+      "count": 1,
+      "verified": 0,
+      "file": "ph.txt"
+    },
+    {
       "cc": "MN",
       "name": "مغولستان",
       "flag": "🇲🇳",
       "count": 1,
       "verified": 0,
       "file": "mn.txt"
-    },
-    {
-      "cc": "KG",
-      "name": "قرقیزستان",
-      "flag": "🇰🇬",
-      "count": 1,
-      "verified": 0,
-      "file": "kg.txt"
-    },
-    {
-      "cc": "BE",
-      "name": "بلژیک",
-      "flag": "🇧🇪",
-      "count": 2,
-      "verified": 0,
-      "file": "be.txt"
-    },
-    {
-      "cc": "TW",
-      "name": "تایوان",
-      "flag": "🇹🇼",
-      "count": 1,
-      "verified": 0,
-      "file": "tw.txt"
-    },
-    {
-      "cc": "TH",
-      "name": "تایلند",
-      "flag": "🇹🇭",
-      "count": 2,
-      "verified": 1,
-      "file": "th.txt"
-    },
-    {
-      "cc": "IM",
-      "name": "جزیره من",
-      "flag": "🇮🇲",
-      "count": 1,
-      "verified": 0,
-      "file": "im.txt"
-    },
-    {
-      "cc": "VG",
-      "name": "جزایر ویرجین",
-      "flag": "🇻🇬",
-      "count": 2,
-      "verified": 0,
-      "file": "vg.txt"
     }
   ],
   "cdn": {
