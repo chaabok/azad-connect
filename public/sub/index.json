@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-11T03:47:09.870Z",
+  "generated": "2026-12-11T11:46:41.527Z",
   "countries": [
     {
       "cc": "TR",
       "name": "ترکیه",
       "flag": "🇹🇷",
       "count": 6,
-      "verified": 1,
+      "verified": 0,
       "file": "tr.txt"
     },
     {
@@ -62,7 +62,7 @@
       "name": "فرانسه",
       "flag": "🇫🇷",
       "count": 6,
-      "verified": 1,
+      "verified": 0,
       "file": "fr.txt"
     },
     {
@@ -78,7 +78,7 @@
       "name": "اتریش",
       "flag": "🇦🇹",
       "count": 4,
-      "verified": 1,
+      "verified": 2,
       "file": "at.txt"
     },
     {
@@ -118,7 +118,7 @@
       "name": "اسپانیا",
       "flag": "🇪🇸",
       "count": 6,
-      "verified": 2,
+      "verified": 1,
       "file": "es.txt"
     },
     {
@@ -197,7 +197,7 @@
       "cc": "LT",
       "name": "لیتوانی",
       "flag": "🇱🇹",
-      "count": 5,
+      "count": 6,
       "verified": 0,
       "file": "lt.txt"
     },
@@ -221,8 +221,8 @@
       "cc": "JP",
       "name": "ژاپن",
       "flag": "🇯🇵",
-      "count": 7,
-      "verified": 7,
+      "count": 6,
+      "verified": 4,
       "file": "jp.txt"
     },
     {
@@ -238,7 +238,7 @@
       "name": "هنگ‌کنگ",
       "flag": "🇭🇰",
       "count": 6,
-      "verified": 4,
+      "verified": 5,
       "file": "hk.txt"
     },
     {
@@ -261,8 +261,8 @@
       "cc": "BR",
       "name": "برزیل",
       "flag": "🇧🇷",
-      "count": 2,
-      "verified": 1,
+      "count": 3,
+      "verified": 2,
       "file": "br.txt"
     },
     {
@@ -270,7 +270,7 @@
       "name": "هند",
       "flag": "🇮🇳",
       "count": 6,
-      "verified": 2,
+      "verified": 1,
       "file": "in.txt"
     },
     {
@@ -310,14 +310,14 @@
       "name": "آلبانی",
       "flag": "🇦🇱",
       "count": 3,
-      "verified": 1,
+      "verified": 0,
       "file": "al.txt"
     },
     {
       "cc": "MY",
       "name": "مالزی",
       "flag": "🇲🇾",
-      "count": 1,
+      "count": 2,
       "verified": 0,
       "file": "my.txt"
     },
