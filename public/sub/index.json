@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-13T03:48:20.312Z",
+  "generated": "2026-12-13T11:44:44.933Z",
   "countries": [
     {
       "cc": "TR",
@@ -54,7 +54,7 @@
       "name": "بریتانیا",
       "flag": "🇬🇧",
       "count": 6,
-      "verified": 3,
+      "verified": 4,
       "file": "gb.txt"
     },
     {
@@ -62,7 +62,7 @@
       "name": "فرانسه",
       "flag": "🇫🇷",
       "count": 6,
-      "verified": 2,
+      "verified": 3,
       "file": "fr.txt"
     },
     {
@@ -77,8 +77,8 @@
       "cc": "AT",
       "name": "اتریش",
       "flag": "🇦🇹",
-      "count": 3,
-      "verified": 3,
+      "count": 4,
+      "verified": 4,
       "file": "at.txt"
     },
     {
@@ -141,7 +141,7 @@
       "cc": "IE",
       "name": "ایرلند",
       "flag": "🇮🇪",
-      "count": 2,
+      "count": 1,
       "verified": 0,
       "file": "ie.txt"
     },
@@ -174,7 +174,7 @@
       "name": "آمریکا",
       "flag": "🇺🇸",
       "count": 6,
-      "verified": 1,
+      "verified": 0,
       "file": "us.txt"
     },
     {
@@ -190,7 +190,7 @@
       "name": "ژاپن",
       "flag": "🇯🇵",
       "count": 6,
-      "verified": 4,
+      "verified": 3,
       "file": "jp.txt"
     },
     {
@@ -206,7 +206,7 @@
       "name": "هنگ‌کنگ",
       "flag": "🇭🇰",
       "count": 6,
-      "verified": 0,
+      "verified": 1,
       "file": "hk.txt"
     },
     {
@@ -214,7 +214,7 @@
       "name": "کره جنوبی",
       "flag": "🇰🇷",
       "count": 6,
-      "verified": 3,
+      "verified": 1,
       "file": "kr.txt"
     },
     {
@@ -229,8 +229,8 @@
       "cc": "BR",
       "name": "برزیل",
       "flag": "🇧🇷",
-      "count": 2,
-      "verified": 1,
+      "count": 3,
+      "verified": 2,
       "file": "br.txt"
     },
     {
@@ -238,7 +238,7 @@
       "name": "هند",
       "flag": "🇮🇳",
       "count": 4,
-      "verified": 1,
+      "verified": 0,
       "file": "in.txt"
     },
     {
@@ -318,7 +318,7 @@
       "name": "آلبانی",
       "flag": "🇦🇱",
       "count": 1,
-      "verified": 1,
+      "verified": 0,
       "file": "al.txt"
     },
     {
